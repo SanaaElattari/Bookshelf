@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">المكتبة</string>
+    <string name="shelf_title">مكتبتي</string>
+    <string name="shelf_subtitle">ملاذك الشخصي للقراءة</string>
+    <string name="tab_want_to_read">أرغب في قراءته</string>
+    <string name="tab_reading">أقرأه حالياً</string>
+    <string name="tab_finished">أنهيته</string>
+    <string name="choose_next_read">اختر كتابي القادم</string>
+    <string name="next_read_dialog_title">كتابك القادم</string>
+    <string name="next_read_empty_message">لا توجد كتب في قائمة \"أرغب في قراءته\".</string>
+    <string name="dialog_close">إغلاق</string>
+    <string name="book_details_title">تفاصيل الكتاب</string>
+    <string name="book_author_label">الكاتب: %s</string>
+    <string name="book_category_label">الفئة: %s</string>
+    <string name="next_read_message">نوصي بقراءة:\n\n%s</string>
+    <string name="book_count_format">%d كتب</string>
+    <plurals name="book_count_plural">
+        <item quantity="zero">%d كتاب</item>
+        <item quantity="one">كتاب واحد</item>
+        <item quantity="two">كتابان</item>
+        <item quantity="few">%d كتب</item>
+        <item quantity="many">%d كتاباً</item>
+        <item quantity="other">%d كتاب</item>
+    </plurals>
+    <string name="login_title">مرحباً بعودتك</string>
+    <string name="login_subtitle">سجل الدخول للوصول إلى مكتبتك</string>
+    <string name="signup_title">إنشاء حساب</string>
+    <string name="signup_subtitle">ابدأ رحلتك القرائية</string>
+    <string name="email_label">البريد الإلكتروني</string>
+    <string name="password_label">كلمة المرور</string>
+    <string name="confirm_password_label">تأكيد كلمة المرور</string>
+    <string name="login_button">تسجيل الدخول</string>
+    <string name="signup_button">إنشاء حساب</string>
+    <string name="no_account_prompt">ليس لديك حساب؟ أنشئ حساباً</string>
+    <string name="has_account_prompt">لديك حساب بالفعل؟ سجل الدخول</string>
+    <string name="logout_button">تسجيل الخروج</string>
+    <string name="error_empty_fields">يرجى ملء جميع الحقول.</string>
+    <string name="error_invalid_email">يرجى إدخال بريد إلكتروني صحيح.</string>
+    <string name="error_password_mismatch">كلمتا المرور غير متطابقتين.</string>
+    <string name="show_password">إظهار كلمة المرور</string>
+    <string name="hide_password">إخفاء كلمة المرور</string>
+    <string name="error_incorrect_credentials">البريد الإلكتروني أو كلمة المرور غير صحيحة.</string>
+    <string name="error_network_connection">تعذر الاتصال. يرجى المحاولة مرة أخرى.</string>
+    <string name="error_email_in_use">هذا البريد الإلكتروني مستخدم بالفعل.</string>
+    <string name="error_weak_password">كلمة المرور ضعيفة جداً. يرجى اختيار كلمة مرور أقوى.</string>
+    <string name="error_auth_failed">فشل التوثيق. يرجى التحقق من بياناتك.</string>
+    <string name="error_signup_failed">فشل التسجيل. يرجى المحاولة مرة أخرى.</string>
+
+    <!-- Open Library Search & Book Details Strings -->
+    <string name="search_books_button">البحث عن كتب</string>
+    <string name="search_screen_title">البحث في المكتبة</string>
+    <string name="search_placeholder">أدخل عنوان الكتاب أو اسم الكاتب…</string>
+    <string name="search_type_title">العنوان</string>
+    <string name="search_type_author">الكاتب</string>
+    <string name="search_button_label">بحث</string>
+    <string name="search_initial_prompt">ابحث في ملايين الكتب في المكتبة المفتوحة حسب العنوان أو الكاتب.</string>
+    <string name="search_loading">جاري البحث في المكتبة المفتوحة…</string>
+    <string name="search_no_results">لم يتم العثور على كتب تطابق \"%s\".</string>
+    <string name="search_error_prefix">فشل البحث: %s</string>
+    <string name="retry_button">إعادة المحاولة</string>
+    <string name="published_year_format">نُشر لأول مرة: %d</string>
+    <string name="unknown_year">سنة النشر غير معروفة</string>
+    <string name="unknown_author">كاتب غير معروف</string>
+    <string name="open_library_id_format">معرّف العمل: %s</string>
+    <string name="back_button">رجوع</string>
+    <string name="back_button_desc">الرجوع</string>
+    <string name="no_book_details_selected">لم يتم تحديد كتاب.</string>
+    <string name="loading_description">جاري تحميل الوصف…</string>
+    <string name="rate_star_desc">تقييم %d من 5 نجوم</string>
+    <string name="no_books_in_category">لا توجد كتب في هذه الفئة.</string>
+    <string name="finding_a_book">جاري البحث عن كتاب…</string>
+
+    <!-- Firebase Saving, Rating, Review & Bookshelf Strings -->
+    <string name="save_to_bookshelf">حفظ في المكتبة</string>
+    <string name="add_to_bookshelf">إضافة إلى المكتبة</string>
+    <string name="add_book_button">+ إضافة كتاب</string>
+    <string name="save_changes_button">حفظ التغييرات</string>
+    <string name="update_bookshelf">تحديث حالة القراءة</string>
+    <string name="saving_book">جاري الحفظ في المكتبة…</string>
+    <string name="book_saved_success">تم حفظ الكتاب في مكتبتك!</string>
+    <string name="book_save_error">فشل حفظ الكتاب: %s</string>
+    <string name="reading_status_label">حالة القراءة</string>
+    <string name="personal_rating_label">تقييمي الشخصي</string>
+    <string name="my_review_label">ملاحظاتي / مراجعني</string>
+    <string name="my_review_placeholder">أضف أفكارك الشخصية أو مراجعتك…</string>
+    <string name="clear_rating">مسح</string>
+    <string name="empty_shelf_title">مكتبتك فارغة</string>
+    <string name="empty_shelf_subtitle">ابدأ في بناء ملاذك القرائي بالبحث عن الكتب في المكتبة المفتوحة.</string>
+    <string name="empty_shelf_search_button">البحث في المكتبة المفتوحة</string>
+    <string name="empty_category_title">لا توجد كتب في \"%s\" بعد</string>
+    <string name="empty_category_subtitle">ابحث في المكتبة المفتوحة لإضافة كتب إلى هذا الرف.</string>
+    <string name="loading_bookshelf">جاري تحميل مكتبتك…</string>
+    <string name="error_loading_bookshelf">خطأ في تحميل المكتبة: %s</string>
+
+    <!-- Genre Discovery Strings -->
+    <string name="surprise_me_button">✨ فاجئني</string>
+    <string name="discovery_title">استكشاف الكتب</string>
+    <string name="discovery_subtitle">حدد نوعاً أدبياً، ثم هز الجهاز أو انقر لاستكشاف كتاب</string>
+    <string name="genre_label">النوع الأدبي</string>
+    <string name="choose_a_genre_label">اختر نوعاً أدبياً</string>
+    <string name="sparkles_icon_desc">أيقونة استكشاف الكتب</string>
+    <string name="shake_instruction">هز جهازك أو انقر أدناه</string>
+    <string name="discover_button_label">استكشف كتاباً</string>
+    <string name="pass_button_label">تخطي</string>
+    <string name="pass_button_desc">تخطي هذا الترشيح</string>
+    <string name="accept_button_label">إضافة إلى أرغب في قراءته</string>
+    <string name="accept_button_desc">إضافة الترشيح إلى قائمة أرغب في قراءته</string>
+    <string name="added_to_want_to_read">تمت الإضافة إلى أرغب في قراءته!</string>
+    <string name="no_more_books_in_genre">لم يتم العثور على كتب جديدة في هذا النوع الأدبي. جرب اختيار نوع آخر!</string>
+    <string name="genre_fantasy">فانتازيا</string>
+    <string name="genre_mystery_thriller">غموض وإثارة</string>
+    <string name="genre_romance">رومانسي</string>
+    <string name="genre_science_fiction">خيال علمي</string>
+    <string name="genre_horror">رعب</string>
+    <string name="genre_historical_fiction">روايات تاريخية</string>
+    <string name="genre_history">تاريخ</string>
+    <string name="genre_nonfiction">كتب غير خيالية</string>
+    <string name="genre_biography_memoir">سيرة ذاتية ومذكرات</string>
+
+    <!-- Description & Removal Strings -->
+    <string name="description_label">الوصف</string>
+    <string name="read_more">قراءة المزيد</string>
+    <string name="show_less">عرض أقل</string>
+    <string name="no_description_available">لا يوجد وصف متاح</string>
+    <string name="remove_from_bookshelf">إزالة من المكتبة</string>
+    <string name="remove_book_dialog_title">إزالة الكتاب</string>
+    <string name="remove_book_dialog_message">هل تريد إزالة \"%s\" من مكتبتك؟ سيتم أيضاً حذف تقييمك وملاحظاتك المحفوظة لهذا الكتاب.</string>
+    <string name="remove_button">إزالة</string>
+    <string name="cancel_button">إلغاء</string>
+    <string name="book_removed_success">تمت إزالة الكتاب</string>
+
+    <!-- Post-Pass Dialog & Total Count Strings -->
+    <string name="find_another_book_dialog_title">فصل آخر؟</string>
+    <string name="find_another_book_dialog_message">هز الجهاز مرة أخرى أو انقر أدناه لاختيار قراءتك القادمة.</string>
+    <string name="discover_again_button">استكشف مجدداً</string>
+    <string name="shake_again_button">هز الجهاز مجدداً</string>
+    <string name="back_to_bookshelf_button">العودة إلى المكتبة</string>
+    <string name="total_books_label">إجمالي الكتب</string>
+</resources>

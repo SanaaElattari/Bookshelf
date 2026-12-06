@@ -1,0 +1,135 @@
+<resources>
+    <string name="app_name">Bookshelf</string>
+    <string name="shelf_title">My Bookshelf</string>
+    <string name="shelf_subtitle">Your personal reading sanctuary</string>
+    <string name="tab_want_to_read">Want to Read</string>
+    <string name="tab_reading">Reading</string>
+    <string name="tab_finished">Finished</string>
+    <string name="choose_next_read">Choose my next read</string>
+    <string name="next_read_dialog_title">Your Next Read</string>
+    <string name="next_read_empty_message">No books in \"Want to Read\" to choose from.</string>
+    <string name="dialog_close">Close</string>
+    <string name="book_details_title">Book Details</string>
+    <string name="book_author_label">Author: %s</string>
+    <string name="book_category_label">Category: %s</string>
+    <string name="next_read_message">We recommend reading:\n\n%s</string>
+    <string name="book_count_format">%d books</string>
+    <plurals name="book_count_plural">
+        <item quantity="one">%d book</item>
+        <item quantity="other">%d books</item>
+    </plurals>
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to access your bookshelf</string>
+    <string name="signup_title">Create Account</string>
+    <string name="signup_subtitle">Start your reading journey</string>
+    <string name="email_label">Email</string>
+    <string name="password_label">Password</string>
+    <string name="confirm_password_label">Confirm Password</string>
+    <string name="login_button">Log In</string>
+    <string name="signup_button">Create Account</string>
+    <string name="no_account_prompt">Don\'t have an account? Sign Up</string>
+    <string name="has_account_prompt">Already have an account? Log In</string>
+    <string name="logout_button">Log Out</string>
+    <string name="error_empty_fields">Please fill in all fields.</string>
+    <string name="error_invalid_email">Please enter a valid email address.</string>
+    <string name="error_password_mismatch">Passwords do not match.</string>
+    <string name="show_password">Show password</string>
+    <string name="hide_password">Hide password</string>
+    <string name="error_incorrect_credentials">Incorrect email or password.</string>
+    <string name="error_network_connection">Unable to connect. Please try again.</string>
+    <string name="error_email_in_use">This email address is already in use.</string>
+    <string name="error_weak_password">The password is too weak. Please choose a stronger password.</string>
+    <string name="error_auth_failed">Authentication failed. Please check your details.</string>
+    <string name="error_signup_failed">Registration failed. Please try again.</string>
+
+    <!-- Open Library Search & Book Details Strings -->
+    <string name="search_books_button">Search Books</string>
+    <string name="search_screen_title">Search Library</string>
+    <string name="search_placeholder">Enter book title or author…</string>
+    <string name="search_type_title">Title</string>
+    <string name="search_type_author">Author</string>
+    <string name="search_button_label">Search</string>
+    <string name="search_initial_prompt">Search millions of books from Open Library by title or author.</string>
+    <string name="search_loading">Searching Open Library…</string>
+    <string name="search_no_results">No books found for \"%s\".</string>
+    <string name="search_error_prefix">Search failed: %s</string>
+    <string name="retry_button">Retry</string>
+    <string name="published_year_format">First published: %d</string>
+    <string name="unknown_year">Publication year unknown</string>
+    <string name="unknown_author">Unknown Author</string>
+    <string name="open_library_id_format">Work ID: %s</string>
+    <string name="back_button">Back</string>
+    <string name="back_button_desc">Go back</string>
+    <string name="no_book_details_selected">No book details selected.</string>
+    <string name="loading_description">Loading description…</string>
+    <string name="rate_star_desc">Rate %d out of 5 stars</string>
+    <string name="no_books_in_category">No books in this category.</string>
+    <string name="finding_a_book">Finding a book…</string>
+
+    <!-- Firebase Saving, Rating, Review & Bookshelf Strings -->
+    <string name="save_to_bookshelf">Save to Bookshelf</string>
+    <string name="add_to_bookshelf">Add to Bookshelf</string>
+    <string name="add_book_button">+ Add Book</string>
+    <string name="save_changes_button">Save Changes</string>
+    <string name="update_bookshelf">Update Reading Status</string>
+    <string name="saving_book">Saving to Bookshelf…</string>
+    <string name="book_saved_success">Book saved to your bookshelf!</string>
+    <string name="book_save_error">Failed to save book: %s</string>
+    <string name="reading_status_label">Reading Status</string>
+    <string name="personal_rating_label">My Rating</string>
+    <string name="my_review_label">My Notes / Review</string>
+    <string name="my_review_placeholder">Add your personal notes or review…</string>
+    <string name="clear_rating">Clear</string>
+    <string name="empty_shelf_title">Your Bookshelf is Empty</string>
+    <string name="empty_shelf_subtitle">Start building your sanctuary by searching for books on Open Library.</string>
+    <string name="empty_shelf_search_button">Search Open Library</string>
+    <string name="empty_category_title">No books in \"%s\" yet</string>
+    <string name="empty_category_subtitle">Search Open Library to add books to this shelf.</string>
+    <string name="loading_bookshelf">Loading your bookshelf…</string>
+    <string name="error_loading_bookshelf">Error loading bookshelf: %s</string>
+
+    <!-- Genre Discovery Strings -->
+    <string name="surprise_me_button">✨ Surprise Me</string>
+    <string name="discovery_title">Book Discovery</string>
+    <string name="discovery_subtitle">Select a genre, then shake or tap to discover a book</string>
+    <string name="genre_label">Genre</string>
+    <string name="choose_a_genre_label">Choose a genre</string>
+    <string name="sparkles_icon_desc">Sparkles book discovery icon</string>
+    <string name="shake_instruction">Shake your device or tap below</string>
+    <string name="discover_button_label">Discover a Book</string>
+    <string name="pass_button_label">Pass</string>
+    <string name="pass_button_desc">Pass on this recommendation</string>
+    <string name="accept_button_label">Add to Want to Read</string>
+    <string name="accept_button_desc">Add recommendation to Want to Read</string>
+    <string name="added_to_want_to_read">Added to Want to Read!</string>
+    <string name="no_more_books_in_genre">No unseen books found in this genre. Try selecting another genre!</string>
+    <string name="genre_fantasy">Fantasy</string>
+    <string name="genre_mystery_thriller">Mystery &amp; Thriller</string>
+    <string name="genre_romance">Romance</string>
+    <string name="genre_science_fiction">Science Fiction</string>
+    <string name="genre_horror">Horror</string>
+    <string name="genre_historical_fiction">Historical Fiction</string>
+    <string name="genre_history">History</string>
+    <string name="genre_nonfiction">Nonfiction</string>
+    <string name="genre_biography_memoir">Biography &amp; Memoir</string>
+
+    <!-- Description & Removal Strings -->
+    <string name="description_label">Description</string>
+    <string name="read_more">Read more</string>
+    <string name="show_less">Show less</string>
+    <string name="no_description_available">No description available</string>
+    <string name="remove_from_bookshelf">Remove from Bookshelf</string>
+    <string name="remove_book_dialog_title">Remove Book</string>
+    <string name="remove_book_dialog_message">Remove \"%s\" from your bookshelf? Your saved rating and notes for this book will also be deleted.</string>
+    <string name="remove_button">Remove</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="book_removed_success">Book removed</string>
+
+    <!-- Post-Pass Dialog & Total Count Strings -->
+    <string name="find_another_book_dialog_title">Another chapter?</string>
+    <string name="find_another_book_dialog_message">Shake again or tap below to find your next read.</string>
+    <string name="discover_again_button">Discover Again</string>
+    <string name="shake_again_button">Shake Again</string>
+    <string name="back_to_bookshelf_button">Back to Bookshelf</string>
+    <string name="total_books_label">Total Books</string>
+</resources>
