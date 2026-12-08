@@ -162,9 +162,9 @@ fun BookshelfScreen(
                     horizontalArrangement = Arrangement.spacedBy(8.dp),
                     verticalAlignment = Alignment.CenterVertically
                 ) {
-                    val totalCount = userBooks.size
+                    val shelfCount = filteredBooks.size
 
-                    // Element 1: Softly tinted rounded Total Books tile (equal 86dp outer width)
+                    // Element 1: Softly tinted rounded Shelf Books tile (counts books in currently selected shelf tab)
                     Surface(
                         shape = RoundedCornerShape(8.dp),
                         color = forestGreen.copy(alpha = 0.08f),
@@ -178,17 +178,13 @@ fun BookshelfScreen(
                             verticalArrangement = Arrangement.Center
                         ) {
                             Text(
-                                text = "$totalCount",
+                                text = "$shelfCount",
                                 fontSize = 15.sp,
                                 fontWeight = FontWeight.Bold,
                                 color = forestGreen
                             )
                             Text(
-                                text = if (totalCount == 1) {
-                                    context.resources.getQuantityString(R.plurals.book_count_plural, 1, 1).replace("1 ", "")
-                                } else {
-                                    stringResource(R.string.total_books_label)
-                                },
+                                text = stringResource(R.string.total_books_label),
                                 fontSize = 9.5.sp,
                                 fontWeight = FontWeight.Medium,
                                 color = forestGreen.copy(alpha = 0.75f),

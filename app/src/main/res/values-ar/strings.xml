@@ -136,5 +136,5 @@
     <string name="discover_again_button">استكشف مجدداً</string>
     <string name="shake_again_button">هز الجهاز مجدداً</string>
     <string name="back_to_bookshelf_button">العودة إلى المكتبة</string>
-    <string name="total_books_label">إجمالي الكتب</string>
+    <string name="total_books_label">كتب الرف</string>
 </resources>
